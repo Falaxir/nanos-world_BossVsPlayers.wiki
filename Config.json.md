@@ -4,7 +4,7 @@ Let's explain some options :
 Set the time of the round in seconds
 
 * `RoundPrepareTimeSeconds`
-Set the time of preparation between each rounds
+Set the time of preparation between each rounds in seconds
 
 * `GlobalSpeedMultiplier`
 Set the speed multiplier of EVERY players (including boss!)
